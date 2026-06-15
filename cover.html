@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cover - Hadist Tematik</title>
+    <style>
+        body { 
+            margin: 0; 
+            padding: 0; 
+            height: 100vh; 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            background-color: #f7f4eb; /* Warna Cream Estetik */
+            font-family: 'Segoe UI', Georgia, serif;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Variasi Background agar Tidak Membosankan */
+        body::before {
+            content: "";
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            border: 2px solid #e6dfcf;
+            border-radius: 50%;
+            top: -100px;
+            right: -100px;
+            z-index: 1;
+        }
+        body::after {
+            content: "";
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            border: 1px dashed #e6dfcf;
+            bottom: -150px;
+            left: -150px;
+            transform: rotate(45deg);
+            z-index: 1;
+        }
+
+        .cover-card {
+            text-align: center;
+            z-index: 2;
+            padding: 40px;
+            max-width: 600px;
+        }
+
+        .decorative-line {
+            width: 60px;
+            height: 3px;
+            background-color: #c5a880; /* Emas redup/estetik */
+            margin: 0 auto 25px auto;
+        }
+
+        .main-title {
+            font-size: 3.2rem;
+            font-weight: 800;
+            color: #2c3e50;
+            letter-spacing: 4px;
+            margin: 0 0 5px 0;
+            line-height: 1.1;
+        }
+
+        .sub-title {
+            font-size: 1.1rem;
+            font-weight: 400;
+            color: #7f8c8d;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 50px;
+        }
+
+        .badge-container {
+            margin-top: 30px;
+            display: inline-block;
+            border-top: 1px solid #dcd5c5;
+            border-bottom: 1px solid #dcd5c5;
+            padding: 15px 30px;
+        }
+
+        .badge-text {
+            font-size: 1.2rem;
+            color: #34495e;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .footer-note {
+            margin-top: 60px;
+            font-size: 0.85rem;
+            color: #95a5a6;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="cover-card">
+        <div class="decorative-line"></div>
+        
+        <!-- Judul Terstruktur Sesuai Permintaan -->
+        <h1 class="main-title">HADIST TEMATIK</h1>
+        <p class="sub-title">kajian hadist rasulloh</p>
+        
+        <!-- Label Review Tambahan -->
+        <div class="badge-container">
+            <span class="badge-text">&amp; 6 REVIEW HADIST</span>
+        </div>
+
+        <p class="footer-note">PORTAL STUDI DIGITAL • ARBAIN AN-NAWAWI</p>
+    </div>
+
+</body>
+</html>

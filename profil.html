@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Penulis & Editor</title>
+    <style>
+        :root {
+            /* Warna latar halaman diselaraskan dengan tone abu-abu kebiruan dari sidebar */
+            --bg-page: #ecf0f1; 
+            --card-bg: #ffffff;
+            --text-dark: #2c3e50;       /* Warna utama sidebar asli */
+            --text-muted: #7f8c8d;
+            --accent-penulis: #16a085;   /* Senada dengan warna hijau toska nama pengelola */
+            --accent-editor: #2980b9;    /* Biru profesional */
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Roboto, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-page);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+            color: var(--text-dark);
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1000px;
+        }
+
+        .main-title {
+            text-align: center;
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 40px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .profile-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        /* Card Styling - Neumorphic Clean */
+        .profile-card {
+            background: var(--card-bg);
+            border-radius: 16px;
+            padding: 35px;
+            box-shadow: 0 10px 25px rgba(44, 62, 80, 0.05);
+            position: relative;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            border: 1px solid rgba(44, 62, 80, 0.08);
+        }
+
+        .profile-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(44, 62, 80, 0.1);
+        }
+
+        /* Garis Aksen Atas Card */
+        .profile-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            border-radius: 16px 16px 0 0;
+        }
+
+        .card-penulis::before { background: var(--accent-penulis); }
+        .card-editor::before { background: var(--accent-editor); }
+
+        /* Badge Peran */
+        .role-tag {
+            align-self: flex-start;
+            padding: 5px 14px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 20px;
+        }
+
+        .card-penulis .role-tag {
+            background-color: #e8f8f5;
+            color: var(--accent-penulis);
+        }
+
+        .card-editor .role-tag {
+            background-color: #eaf2f8;
+            color: var(--accent-editor);
+        }
+
+        /* Identitas */
+        .profile-name {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 4px;
+        }
+
+        .profile-instansi {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            font-weight: 500;
+            margin-bottom: 20px;
+        }
+
+        .divider {
+            height: 1px;
+            background: #f2f4f4;
+            margin-bottom: 20px;
+        }
+
+        /* Paragraf Biografi */
+        .biography-paragraph {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: #34495e;
+            text-align: justify;
+        }
+
+        /* Metadata Badge di Bagian Bawah */
+        .meta-info {
+            margin-top: auto;
+            padding-top: 25px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .meta-item {
+            background: #f8f9fa;
+            border: 1px solid #d5dbdb;
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-size: 0.8rem;
+            color: var(--text-dark);
+            font-weight: 500;
+        }
+
+        /* Responsive Breakpoint Tablet/HP */
+        @media (max-width: 800px) {
+            .profile-grid {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+            body {
+                padding: 20px 15px;
+            }
+            .main-title {
+                font-size: 1.6rem;
+                margin-bottom: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="main-title">Profil Pengelola Halaman</h1>
+        
+        <div class="profile-grid">
+            
+            <!-- KARTU PROFIL PENULIS (SITI NURHALIJAH) -->
+            <div class="profile-card card-penulis">
+                <div class="role-tag">Profil Penulis</div>
+                <h2 class="profile-name">Siti Nurhalijah</h2>
+                <p class="profile-instansi">UIN Sultan Maulana Hasanuddin Banten</p>
+                
+                <div class="divider"></div>
+                
+                <p class="biography-paragraph">
+                    Siti Nurhalijah, saat ini merupakan mahasiswa Program Studi Ilmu Al-Qur'an dan Tafsir di Universitas Islam Negeri Sultan Maulana Hasanudin Banten (UIN SMH Banten) dengan NIM 241320079. Saat ini, saya sedang menempuh semester 3 C. Saya berasal dari Pandeglang, Banten, dan telah menyelesaikan pendidikan di Sekolah Dasar Negeri Pandeglang 10, lalu melanjutkan studi di MTs Al-Ihsan dan MA Al-Ihsan. Sejak awal kuliah, saya merasa sangat tertarik dengan kajian Al-Qur'an dan Tafsir, dan berkomitmen untuk terus mengembangkan pemahaman serta pengetahuan saya di bidang ini.
+                </p>
+                
+                <div class="meta-info">
+                    <span class="meta-item">NIM: 241320079</span>
+                    <span class="meta-item">Semester 3 C</span>
+                    <span class="meta-item">Asal: Pandeglang</span>
+                </div>
+            </div>
+
+            <!-- KARTU PROFIL EDITOR (AHMAD ABDAN NURIKHAN) -->
+            <div class="profile-card card-editor">
+                <div class="role-tag">Profil Editor</div>
+                <h2 class="profile-name">Ahmad Abdan Nurikhan</h2>
+                <p class="profile-instansi">UIN Sultan Maulana Hasanuddin Banten</p>
+                
+                <div class="divider"></div>
+                
+                <p class="biography-paragraph">
+                    Ahmad Abdan Nurikhan, saat ini merupakan Program Studi Ilmu Hadist di Universitas Islam Negeri Banten Sultan Maulana Hasanuddin Banten (UIN SMH Banten) dengan NIM 251305031, saat ini, saya sedang menempuh semester 2 B. Saya berasal dari Bekasi, Jawa Barat, dan telah menyelesaikan pendidikan Sekolah Dasar Negeri Limus Nunggal 03, lalu melanjutkan studi di MTs Salafiyah Miftahul Hidayah dan MA Salafiyah Miftahul Hidayah. Sejak awal kuliah, saya merasa sangat tertarik dengan kajian Ilmu Hadist dan berkomitmen untuk terys mengembangkan pemahaman serta pengetahuan saya di bidang ini.
+                </p>
+                
+                <div class="meta-info">
+                    <span class="meta-item">NIM: 251305031</span>
+                    <span class="meta-item">Semester 2 B</span>
+                    <span class="meta-item">Asal: Bekasi</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
